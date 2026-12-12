@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sumit Bhanj Portfolio</title>
+<meta name="description" content="Portfolio of Sumit Bhanj, Java Full Stack Developer based in Hyderabad.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#e10600">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏁</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=Inter:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<nav class="top" id="nav" aria-label="Primary">
+  <a class="brand" href="#top" data-go="#top">SUMIT <b>BHANJ</b></a>
+  <div class="tools">
+    <button class="ib" id="sBtn" aria-label="Search portfolio"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <button class="ib" id="mBtn" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</nav>
+
+<div class="ov" id="menu" role="dialog" aria-label="Menu" aria-modal="true">
+  <button class="ib x" data-close aria-label="Close menu"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <div class="menu">
+    <a href="#about" data-go="#about"><small>01</small>About</a>
+    <a href="#skills" data-go="#skills"><small>02</small>Skills</a>
+    <a href="#experience" data-go="#experience"><small>03</small>Experience</a>
+    <a href="#projects" data-go="#projects"><small>04</small>Projects</a>
+    <a href="#education" data-go="#education"><small>05</small>Education</a>
+    <a href="#certifications" data-go="#certifications"><small>06</small>Certifications</a>
+    <a href="#contact" data-go="#contact"><small>07</small>Contact</a>
+  </div>
+</div>
+
+<div class="ov search" id="search" role="dialog" aria-label="Search" aria-modal="true">
+  <button class="ib x" data-close aria-label="Close search"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <input id="q" type="search" placeholder="Search skills, projects…" aria-label="Search the portfolio" autocomplete="off">
+  <ul id="res"></ul>
+</div>
+
+<header class="intro" id="top">
+  <div class="stage" id="stage">
+    <h1 class="wtext" id="wtext"><span>Welcome</span><span>to my</span><span>portfolio</span></h1>
+    <div class="hint" id="hint"><i></i></div>
+  </div>
+</header>
+
+<main id="main">
+<section id="about">
+  <p class="eyebrow rv">01 — About</p>
+  <h2 class="rv">Code with <em>drive.</em></h2>
+  <p class="lead rv">I’m <strong>Sumit Bhanj</strong>, a Computer Science graduate from ITER, S’O’A University (2026), based in Hyderabad. I build for the web in Java, SQL, HTML, CSS and JavaScript, and I’m now deepening my backend skills with Spring Boot in a Java Full Stack course at Codegnan.</p>
+  <p class="lead rv" style="margin-top:28px;color:#b8b8b8;font-size:clamp(1.05rem,2vw,1.4rem)">Two internships taught me to build responsive pages and connect live APIs, and my college work includes a deep learning image forgery detector. I’m looking for a Java Full Stack Developer role in Hyderabad, and I can join at Madhapur and attend interviews in person.</p>
+  <div class="facts rv">
+    <div><b>B.Tech CSE</b><span>ITER, S’O’A · 2026</span></div>
+    <div><b>2</b><span>Internships completed</span></div>
+    <div><b>Java</b><span>Full Stack in progress</span></div>
+    <!-- <div><b>Madhapur</b><span>Ready to join</span></div> -->
+  </div>
+</section>
+
+<section id="skills">
+  <p class="eyebrow rv">02 — Skills</p>
+  <h2 class="rv">The <em>toolkit.</em></h2>
+  <div class="skgrid">
+    <div class="sk rv"><h3>Languages</h3><div class="chips"><span class="chip">Java</span><span class="chip l">Advanced Java (learning)</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">SQL</span></div></div>
+    <div class="sk rv"><h3>Frameworks &amp; Web</h3><div class="chips"><span class="chip l">Spring Boot (learning)</span><span class="chip">ReactJS</span><span class="chip">NodeJS</span><span class="chip">Angular</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">REST API integration</span></div></div>
+    <div class="sk rv"><h3>Database</h3><div class="chips"><span class="chip">MySQL</span></div></div>
+    <div class="sk rv"><h3>Tools &amp; Platforms</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">GitHub Actions</span><span class="chip">Docker</span><span class="chip">Postman</span><span class="chip">VS Code</span></div></div>
+    <div class="sk rv"><h3>Core CS</h3><div class="chips"><span class="chip">OOP</span><span class="chip">DBMS</span><span class="chip">Operating Systems</span><span class="chip">Data Structures &amp; Algorithms</span></div></div>
+  </div>
+</section>
+
+<section id="experience">
+  <p class="eyebrow rv">03 — Experience</p>
+  <h2 class="rv">The <em>track</em> record.</h2>
+  <div class="tl">
+    <article class="job rv"><time>Ongoing · Expected Dec 2026</time><h3>Java Full Stack Development Trainee</h3><p class="co">Codegnan</p>
+      <ul><li>Studying Java, SQL, HTML, CSS and JavaScript as part of the full stack curriculum.</li><li>Practising with small projects and coding problems.</li></ul>
+      <div class="tags"><span>Java</span><span>SQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+    <article class="job rv"><time>09 Jun 2025 – 09 Sep 2025</time><h3>Software Engineering Intern</h3><p class="co">Techriff Private Limited</p>
+      <ul><li>Wrote responsive web pages in HTML, CSS and JavaScript.</li><li>Connected a live weather API so the page shows current conditions.</li><li>Chained several API calls into automation workflows.</li><li>Worked with the dev team to make the interface simpler to use.</li></ul>
+      <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>REST APIs</span></div></article>
+    <article class="job rv"><time>15 Jul 2024 – 31 Jul 2024</time><h3>Intern</h3><p class="co">MECON Limited, Ranchi, Jharkhand</p>
+      <ul><li>Built front-end pages in HTML and CSS over a 2-week internship.</li><li>Picked up how real web design projects are planned and laid out.</li><li>Fixed layout and styling bugs.</li></ul>
+      <div class="tags"><span>HTML</span><span>CSS</span></div></article>
+  </div>
+</section>
+
+<section id="projects">
+  <p class="eyebrow rv">04 — Projects</p>
+  <h2 class="rv">Selected <em>work.</em></h2>
+  <article class="proj rv">
+    <a class="pv" href="https://flybeyond.netlify.app/" target="_blank" rel="noopener" aria-label="Open Flight Booking live demo"><b>01</b><i>Live preview →</i></a>
+    <div>
+      <h3>Flight Booking</h3>
+      <p>A responsive flight search page built so travellers can search comfortably on small screens.</p>
+      <h4>Problem</h4><p>Flight search forms are cramped on phones and easy to submit incomplete.</p>
+      <h4>Key features</h4>
+      <ul><li>Three input groups (destination, travel dates, passenger details) in one form.</li><li>JavaScript validation blocks incomplete searches before submit.</li><li>CSS layout adjusted for phone, tablet and desktop widths.</li></ul>
+      <h4>My contribution</h4><p>Designed and built the page end to end.</p>
+      <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+      <div class="btns"><a class="btn r" href="https://flybeyond.netlify.app/" target="_blank" rel="noopener">Live demo ↗</a><a class="btn" href="https://github.com/SumitBhanj" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </div>
+  </article>
+  <article class="proj rv">
+    <div class="pv" aria-hidden="true"><b>02</b><i>ResNet50 · Watermarking</i></div>
+    <div>
+      <h3>Fake Image Detection</h3>
+      <p>Deep learning based fake image detection using digital watermarking, built as college work.</p>
+      <h4>Problem</h4><p>Telling authentic images apart from manipulated ones.</p>
+      <h4>Key features</h4>
+      <ul><li>Trained a 50-layer ResNet50 CNN to classify authentic versus manipulated images.</li><li>Added digital watermarking to the pipeline.</li><li>Tested on deepfake datasets.</li></ul>
+      <h4>My contribution</h4><p>Trained the model and integrated watermarking into the pipeline.</p>
+      <div class="tags"><span>Python</span><span>CNN</span><span>ResNet50</span></div>
+      <div class="btns"><a class="btn" href="https://github.com/SumitBhanj" target="_blank" rel="noopener">GitHub profile ↗</a></div>
+    </div>
+  </article>
+</section>
+
+<section id="education">
+  <p class="eyebrow rv">05 — Education</p>
+  <h2 class="rv">The <em>foundation.</em></h2>
+  <div class="edu rv">
+    <article><time>2022 – 2026</time><h3>B.Tech, Computer Science &amp; Engineering</h3><p>ITER, S’O’A University, Bhubaneswar</p><div class="big">7.05<small style="font-size:1rem;color:var(--mute)"> / 10 CGPA</small></div></article>
+    <article><time>2022</time><h3>12th CBSE</h3><p>Computer Science, PCM · K.V. Khurda Road</p><div class="big">71%</div></article>
+    <article><time>2020</time><h3>10th CBSE</h3><p>K.V. Khurda Road</p><div class="big">76%</div></article>
+  </div>
+</section>
+
+<section id="certifications">
+  <p class="eyebrow rv">06 — Certifications</p>
+  <h2 class="rv">Credentials<em>.</em></h2>
+  <div class="certs">
+    <article class="rv"><b>01</b><h3>Core Java</h3><span>Lakshya Institute of Technology</span></article>
+    <article class="rv"><b>02</b><h3>Generative AI Basics</h3><span>Oracle</span></article>
+    <article class="rv"><b>03</b><h3>Java Full Stack Development</h3><span>Codegnan · Ongoing, expected Dec 2026</span></article>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="in">
+    <p class="eyebrow rv">07 — Contact</p>
+    <h2 class="rv">Let’s build something great together.</h2>
+    <div class="btns rv"><a class="btn" href="mailto:sumitbhanj300@gmail.com?subject=Hello%20Sumit">Get in touch →</a><a class="btn o" href="tel:+917326987579">Call me</a></div>
+    <div class="links rv">
+      <a href="mailto:sumitbhanj300@gmail.com"><small>Email</small><span>sumitbhanj300@gmail.com</span></a>
+      <a href="https://www.linkedin.com/in/sumit-bhanj-b2991b24b/" target="_blank" rel="noopener"><small>LinkedIn</small><span>sumit-bhanj ↗</span></a>
+      <a href="https://github.com/SumitBhanj" target="_blank" rel="noopener"><small>GitHub</small><span>SumitBhanj ↗</span></a>
+      <a href="tel:+917326987579"><small>Phone</small><span>+91-7326987579</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><span>© 2026 Sumit Bhanj · Hyderabad, India</span><span>Sumit Bhanj Portfolio</span></footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
